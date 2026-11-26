@@ -12,7 +12,7 @@ One dating-app bio for an AI: AI, 3 years old, 40,000 hours of training, 0 succe
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (166 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (165 characters, one line, deterministic).
 
 ---
 
